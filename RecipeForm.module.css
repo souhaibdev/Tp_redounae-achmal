@@ -1,0 +1,165 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+}
+
+.form {
+  background-color: white;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 280px;
+  min-width: 240px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #1f2937;
+}
+
+.label {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 3px;
+}
+
+.input,
+.select,
+.textarea {
+  width: 100%;
+  height: 28px;
+  padding: 4px 6px;
+  font-size: 11px;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  margin-bottom: 8px;
+  outline: none;
+}
+
+.textarea {
+  height: 70px;
+  resize: vertical;
+}
+
+.ingredientRow {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 5px;
+}
+
+.ingredientRow .input {
+  flex: 1;
+  height: 28px;
+}
+
+.removeButton {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 0 8px;
+  height: 28px;
+  font-size: 11px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.removeButton:hover {
+  background-color: #dc2626;
+}
+
+.addButton {
+  background-color: #10b981;
+  color: white;
+  padding: 0 10px;
+  height: 28px;
+  font-size: 11px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.addButton:hover {
+  background-color: #059669;
+}
+
+.slider {
+  width: 100%;
+  height: 5px;
+  margin-bottom: 5px;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.saveButton,
+.cancelButton {
+  height: 28px;
+  font-size: 11px;
+  padding: 0 10px;
+  border-radius: 5px;
+  border: none;
+  flex: 1;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.saveButton {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.saveButton:hover {
+  background-color: #2563eb;
+}
+
+.cancelButton {
+  background-color: #6b7280;
+  color: white;
+}
+
+.cancelButton:hover {
+  background-color: #4b5563;
+}
+
+.preview {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-top: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.close {
+  height: 24px;
+  padding: 0 6px;
+  font-size: 11px;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  background: #fff;
+  color: #374151;
+  cursor: pointer;
+}
